@@ -1,0 +1,9 @@
+{
+  "packageName": "com.personal.deepseekchat",
+  "versionCode": 52,
+  "versionName": "2.44.1",
+  "apkUrl": "https://github.com/xghgujchy/RainHub-Releases/releases/download/v2.44.1/RainHub-2.44.1.apk",
+  "sha256": "d4f7b8b63f6bd2ee71c73b36350e6e582370ff4f8ddd5057113f4deae20f18a6",
+  "sizeBytes": 73186189,
+  "notes": "修复检查更新和下载连接超时，保留整天账单删除及消费占比同步更新功能。"
+}
